@@ -1,4 +1,4 @@
-# System architecture — InstaPilot AI
+# System architecture — Metha AI
 
 ## High-level
 

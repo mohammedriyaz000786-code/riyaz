@@ -1,6 +1,6 @@
 # Official Meta Instagram setup
 
-InstaPilot uses **Instagram API with Instagram Login** (host `graph.instagram.com`), not Instagram Basic Display and not unofficial clients.
+Metha AI uses **Instagram API with Instagram Login** (host `graph.instagram.com`), not Instagram Basic Display and not unofficial clients.
 
 ## Account eligibility
 

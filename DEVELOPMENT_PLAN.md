@@ -1,4 +1,4 @@
-# InstaPilot AI — Development Plan
+# Metha AI — Development Plan
 
 ## Execution status
 

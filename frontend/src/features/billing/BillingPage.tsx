@@ -103,7 +103,7 @@ export default function BillingPage() {
             </span>
             <p className="mt-4 text-sm font-bold">Protected payments</p>
             <p className="mt-2 text-xs leading-5 text-slate-500">
-              Card details never pass through or remain on InstaPilot servers.
+              Card details never pass through or remain on Metha AI servers.
             </p>
           </div>
         </Card>

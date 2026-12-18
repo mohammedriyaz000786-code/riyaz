@@ -32,9 +32,9 @@ export default function ForgotPasswordPage() {
           className="mb-8 flex items-center gap-3"
         >
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-xs font-bold text-white">
-            IP
+            MA
           </span>
-          <span className="font-bold">InstaPilot AI</span>
+          <span className="font-bold">Metha AI</span>
         </Link>
         {done ? (
           <div className="py-4 text-center">

@@ -1,4 +1,4 @@
-# InstaPilot AI API
+# Metha AI API
 
 The REST API is versioned under `/api/v1/`.
 

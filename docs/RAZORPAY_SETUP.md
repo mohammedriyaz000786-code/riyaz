@@ -1,6 +1,6 @@
 # Razorpay billing setup
 
-InstaPilot treats PostgreSQL subscription records as the source of truth. Razorpay Checkout callbacks never activate a plan by themselves.
+Metha AI treats PostgreSQL subscription records as the source of truth. Razorpay Checkout callbacks never activate a plan by themselves.
 
 Official docs used:
 

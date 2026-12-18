@@ -179,7 +179,7 @@ SIMPLE_JWT = {
 }
 
 SPECTACULAR_SETTINGS = {
-    "TITLE": "InstaPilot AI API",
+    "TITLE": "Metha AI API",
     "VERSION": "1.0.0",
     "DESCRIPTION": "Multi-tenant Instagram DM automation API",
 }
@@ -231,7 +231,7 @@ CELERY_BEAT_SCHEDULE = {
 EMAIL_BACKEND = env(
     "EMAIL_BACKEND", default="django.core.mail.backends.console.EmailBackend"
 )
-DEFAULT_FROM_EMAIL = env("DEFAULT_FROM_EMAIL", default="InstaPilot AI <noreply@localhost>")
+DEFAULT_FROM_EMAIL = env("DEFAULT_FROM_EMAIL", default="Metha AI <noreply@localhost>")
 EMAIL_HOST = env("EMAIL_HOST", default="")
 EMAIL_PORT = env.int("EMAIL_PORT", default=587)
 EMAIL_HOST_USER = env("EMAIL_HOST_USER", default="")
@@ -273,14 +273,4 @@ LOGGING = {
     },
     "handlers": {"console": {"class": "logging.StreamHandler", "formatter": "verbose"}},
     "root": {"handlers": ["console"], "level": "INFO"},
-}
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'instapilot_db',
-        'USER': 'postgres',
-        'PASSWORD': 'Ismail09042005@',
-        'HOST': '127.0.0.1',
-        'PORT': '5432',
-    }
 }

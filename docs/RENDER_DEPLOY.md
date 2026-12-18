@@ -5,7 +5,7 @@ The repository includes a Render Blueprint at `render.yaml`. It provisions the f
 ## Deploy
 
 1. Push the repository to GitHub.
-2. In Render, choose **New → Blueprint** and connect the InstaPilot repository.
+2. In Render, choose **New → Blueprint** and connect this repository.
 3. Select the branch containing `render.yaml` and review the Blueprint resources. Check Render's current pricing before creating them.
 4. Provide the prompted `DATABASE_URL` for PostgreSQL and the secrets for the Instagram Login App ID/secret, Meta App Secret, webhook verify token, and Anthropic API key. Render generates Django's secret key and the Fernet encryption key.
 5. Create the Blueprint and wait for the services to finish their first deploy.

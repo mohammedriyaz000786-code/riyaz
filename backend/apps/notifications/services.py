@@ -5,11 +5,11 @@ from django.utils import timezone
 from .models import Notification
 
 TEMPLATES = {
-    "email_verification": ("Verify your InstaPilot AI email", "Confirm your email: {url}"),
-    "password_reset": ("Reset your InstaPilot AI password", "Reset password: {url}"),
+    "email_verification": ("Verify your Metha AI email", "Confirm your email: {url}"),
+    "password_reset": ("Reset your Metha AI password", "Reset password: {url}"),
     "trial_started": ("Your 30-day trial has started", "Trial started for {organization} ({days} days)."),
-    "trial_reminder_7d": ("Your trial ends in 7 days", "Your InstaPilot trial has {days} days remaining."),
-    "trial_reminder_3d": ("Your trial ends in 3 days", "Your InstaPilot trial has {days} days remaining."),
+    "trial_reminder_7d": ("Your trial ends in 7 days", "Your Metha AI trial has {days} days remaining."),
+    "trial_reminder_3d": ("Your trial ends in 3 days", "Your Metha AI trial has {days} days remaining."),
     "trial_expired": ("Your trial has expired", "Subscribe to keep automating {organization}."),
     "subscription_activated": ("Subscription activated", "Plan {plan} is now active."),
     "payment_failed": ("Payment failed", "Please update your payment method."),

@@ -28,9 +28,9 @@ export default function LoginPage() {
       <section className="hidden flex-col justify-between p-12 lg:flex">
         <Link to="/" className="flex items-center gap-3">
           <span className="grid h-10 w-10 place-items-center rounded-xl bg-brand-600 text-sm font-bold text-white">
-            IP
+            MA
           </span>
-          <span className="text-lg font-bold">InstaPilot AI</span>
+          <span className="text-lg font-bold">Metha AI</span>
         </Link>
         <div className="max-w-xl">
           <blockquote className="text-4xl font-bold leading-tight tracking-tight">
@@ -40,16 +40,16 @@ export default function LoginPage() {
             Trusted automation with human control at every step.
           </p>
         </div>
-        <p className="text-sm text-slate-400">© 2026 InstaPilot AI</p>
+        <p className="text-sm text-slate-400">© 2026 Metha AI</p>
       </section>
       <section className="grid place-items-center bg-white px-5 py-10 shadow-[-20px_0_60px_rgba(15,23,42,.04)]">
         <form onSubmit={submit} className="w-full max-w-[390px]">
           <div className="mb-8 lg:hidden">
             <Link to="/" className="flex items-center gap-3">
               <span className="grid h-10 w-10 place-items-center rounded-xl bg-brand-600 text-sm font-bold text-white">
-                IP
+                MA
               </span>
-              <span className="font-bold">InstaPilot AI</span>
+              <span className="font-bold">Metha AI</span>
             </Link>
           </div>
           <p className="text-sm font-bold text-brand-600">Welcome back</p>
@@ -106,7 +106,7 @@ export default function LoginPage() {
             <ArrowRight size={18} />
           </button>
           <p className="mt-6 text-center text-sm text-slate-500">
-            New to InstaPilot?{" "}
+            New to Metha AI?{" "}
             <Link className="font-semibold text-brand-600" to="/register">
               Create a workspace
             </Link>

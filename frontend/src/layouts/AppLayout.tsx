@@ -56,10 +56,10 @@ export default function AppLayout() {
       <div className="flex h-20 items-center border-b border-slate-200/70 px-5 dark:border-slate-800">
         <button onClick={() => navigate("/app")} className="flex items-center gap-3">
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-violet-700 text-sm font-bold text-white shadow-lg shadow-brand-500/20">
-            IP
+            MA
           </span>
           <span className="text-lg font-bold tracking-tight text-slate-950 dark:text-white">
-            InstaPilot
+            Metha AI
           </span>
         </button>
         <button

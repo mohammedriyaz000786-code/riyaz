@@ -11,7 +11,7 @@ describe("LandingPage", () => {
       </MemoryRouter>,
     );
 
-    expect(screen.getByText("InstaPilot AI")).toBeInTheDocument();
+    expect(screen.getByText("Metha AI")).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: /Make every DM feel personal/i })).toBeInTheDocument();
   });
 });

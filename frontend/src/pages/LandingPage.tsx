@@ -8,7 +8,7 @@ export default function LandingPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#f8fafc] text-slate-950">
       <nav className="relative z-20 mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
-        <Link to="/" className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-violet-700 text-sm font-bold text-white shadow-lg shadow-brand-500/20">IP</span><span className="text-lg font-bold tracking-tight">InstaPilot AI</span></Link>
+        <Link to="/" className="flex items-center gap-3">        <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-violet-700 text-sm font-bold text-white shadow-lg shadow-brand-500/20">MA</span><span className="text-lg font-bold tracking-tight">Metha AI</span></Link>
         <div className="flex items-center gap-1 sm:gap-3"><Link className="hidden px-4 py-2 text-sm font-semibold text-slate-600 sm:inline" to="/pricing">Pricing</Link><Link className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold shadow-sm" to="/login">Sign in</Link><Link className="ml-1 hidden rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/20 sm:inline" to="/register">Start free trial</Link></div>
       </nav>
 
