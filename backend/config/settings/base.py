@@ -21,6 +21,7 @@ env = environ.Env(
             "http://localhost:5173",
             "http://127.0.0.1:5173",
             "https://instapilot-nknd.onrender.com",
+            "https://metha.onrender.com",
         ],
     ),
     TRIAL_DAYS=(int, 30),
