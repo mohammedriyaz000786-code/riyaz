@@ -51,6 +51,22 @@ export default function AppLayout() {
     localStorage.setItem("theme", dark ? "dark" : "light");
   }, [dark]);
 
+  useEffect(() => {
+    if (!mobileOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMobileOpen(false);
+    };
+
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", closeOnEscape);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [mobileOpen]);
+
   const sidebar = (
     <div className="flex h-full flex-col">
       <div className="flex h-20 items-center border-b border-slate-200/70 px-5 dark:border-slate-800">
@@ -146,7 +162,11 @@ export default function AppLayout() {
             onClick={() => setMobileOpen(false)}
             aria-label="Close overlay"
           />
-          <aside className="absolute bottom-0 left-0 top-0 w-[280px] bg-white shadow-2xl dark:bg-slate-900">
+          <aside
+            id="mobile-navigation"
+            aria-label="Mobile navigation"
+            className="absolute bottom-0 left-0 top-0 w-[min(280px,calc(100vw-1rem))] overflow-y-auto bg-white shadow-2xl dark:bg-slate-900"
+          >
             {sidebar}
           </aside>
         </div>
@@ -157,6 +177,8 @@ export default function AppLayout() {
             className="mr-3 grid h-10 w-10 place-items-center rounded-xl border border-slate-200 lg:hidden dark:border-slate-800"
             onClick={() => setMobileOpen(true)}
             aria-label="Open menu"
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-navigation"
           >
             <Menu size={20} />
           </button>
