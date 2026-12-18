@@ -7,9 +7,31 @@ const LandingScene = lazy(() => import("../components/LandingScene"));
 export default function LandingPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#f8fafc] text-slate-950">
-      <nav className="relative z-20 mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
-        <Link to="/" className="flex items-center gap-3">        <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-violet-700 text-sm font-bold text-white shadow-lg shadow-brand-500/20">MA</span><span className="text-lg font-bold tracking-tight">Metha AI</span></Link>
-        <div className="flex items-center gap-1 sm:gap-3"><Link className="hidden px-4 py-2 text-sm font-semibold text-slate-600 sm:inline" to="/pricing">Pricing</Link><Link className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold shadow-sm" to="/login">Sign in</Link><Link className="ml-1 hidden rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/20 sm:inline" to="/register">Start free trial</Link></div>
+      <nav className="relative z-20 mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-4 sm:px-8 sm:py-5">
+        <Link to="/" className="flex shrink-0 items-center gap-3">
+          <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-violet-700 text-sm font-bold text-white shadow-lg shadow-brand-500/20">MA</span>
+          <span className="text-lg font-bold tracking-tight">Metha AI</span>
+        </Link>
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          <Link
+            className="hidden px-4 py-2 text-sm font-semibold text-slate-600 transition hover:text-brand-700 sm:inline"
+            to="/pricing"
+          >
+            Pricing
+          </Link>
+          <Link
+            className="rounded-xl border-2 border-brand-200 bg-white px-3 py-2.5 text-xs font-bold text-brand-800 shadow-sm transition hover:border-brand-400 hover:bg-brand-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-300/60 sm:px-4 sm:text-sm"
+            to="/login"
+          >
+            Sign in
+          </Link>
+          <Link
+            className="rounded-xl bg-gradient-to-r from-brand-600 to-violet-600 px-3 py-2.5 text-xs font-bold text-white shadow-lg shadow-brand-600/25 transition hover:-translate-y-0.5 hover:from-brand-700 hover:to-violet-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-300/60 sm:px-4 sm:text-sm"
+            to="/register"
+          >
+            Sign up
+          </Link>
+        </div>
       </nav>
 
       <section className="relative mx-auto grid max-w-7xl items-center gap-8 px-5 pb-16 pt-12 sm:px-8 sm:pt-16 lg:min-h-[650px] lg:grid-cols-[0.94fr_1.06fr] lg:gap-4 lg:pb-20">

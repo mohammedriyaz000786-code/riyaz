@@ -13,5 +13,13 @@ describe("LandingPage", () => {
 
     expect(screen.getByText("Metha AI")).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: /Make every DM feel personal/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Sign in" })).toHaveAttribute(
+      "href",
+      "/login",
+    );
+    expect(screen.getByRole("link", { name: "Sign up" })).toHaveAttribute(
+      "href",
+      "/register",
+    );
   });
 });
